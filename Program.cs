@@ -69,7 +69,7 @@ namespace permier_programme
             }
             else if (age == 17)
             {
-                Console.WriteLine("Encore un an pour la majoritée");
+                Console.WriteLine("Encore un an pour la majoritée ;)");
             }
             else if ((age == 1) || (age == 2) || (age == 3))
             {
